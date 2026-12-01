@@ -109,7 +109,7 @@ function loadPreferences() {
         currency: "EUR",
         lastSearch: null
     };
-
+    
     try {
         const rawData = localStorage.getItem("user_preferences");
         if (!rawData) return defaultPreferences;
